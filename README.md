@@ -152,14 +152,14 @@ pip install tensorflow scikit-learn pandas numpy matplotlib seaborn openpyxl
 ### Menjalankan Notebook
 1. Clone repositori ini:
    ```bash
-   git clone https://github.com/wildanhatami/pkk-ann-dry-bean-classification.git
-   cd pkk-ann-dry-bean-classification
+   git clone https://github.com/wildanhatami/dry-bean-classification-ann.git
+   cd dry-bean-classification-ann
    ```
-2. Unduh dataset dari UCI:  
+2. Unduh dataset dari UCI dan letakkan di folder `data/`:  
    🔗 https://archive.ics.uci.edu/dataset/602/dry+bean+dataset
 3. Buka dan jalankan notebook:
    ```bash
-   jupyter notebook CODE_Mini_Project_PKK_Kelompok_25.ipynb
+   jupyter notebook notebooks/dry_bean_classification_ann.ipynb
    ```
 4. Atau buka di Google Colab:  
    🔗 https://colab.research.google.com/drive/1aQUD888x2xJv18eZ3X5FBnq4-0N1Gqfs?usp=sharing
@@ -169,11 +169,16 @@ pip install tensorflow scikit-learn pandas numpy matplotlib seaborn openpyxl
 ## 📁 Struktur Repositori
 
 ```
-📦 pkk-ann-dry-bean-classification/
-├── 📓 CODE_Mini_Project_PKK_Kelompok_25.ipynb   # Notebook utama
-├── 📄 Laporan Akhir Projek PKK_Kelompok 25.docx # Laporan lengkap
+📦 dry-bean-classification-ann/
+├── 📓 notebooks/
+│   └── dry_bean_classification_ann.ipynb   # Notebook utama (EDA, training, evaluasi)
+├── 📄 docs/
+│   └── Laporan Akhir PKK - Klasifikasi Biji Kacang (Kelompok 25).docx
+├── 🚫 .gitignore
 └── 📖 README.md
 ```
+
+> **Catatan:** Dataset tidak disertakan dalam repositori. Unduh secara mandiri dari [UCI ML Repository](https://archive.ics.uci.edu/dataset/602/dry+bean+dataset) dan tempatkan di folder `data/` (sudah di-ignore oleh `.gitignore`).
 
 ---
 
